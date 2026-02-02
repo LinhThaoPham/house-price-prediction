@@ -7,7 +7,8 @@ pipeline {
     }
 
     environment {
-        REGISTRY = 'bitis2004/house-price-prediction-api'
+        // REGISTRY = 'bitis2004/house-price-prediction-api'
+        REGISTRY='linhthaopham/house-price-prediction-api'
         REGISTRY_CREDENTIAL = 'dockerhub'
         IMAGE_TAG = 'latest'
     }
